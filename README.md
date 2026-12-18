@@ -7,10 +7,10 @@
 <p>
   <a href="https://www.hackathonradar.com"><img alt="Live version" src="https://img.shields.io/badge/live-hackathonradar.com-6d28d9"></a>
   <img alt="Updated daily" src="https://img.shields.io/badge/updated-daily-brightgreen">
-  <img alt="Hackathons listed" src="https://img.shields.io/badge/live%20%26%20soon-395-blue">
+  <img alt="Hackathons listed" src="https://img.shields.io/badge/live%20%26%20soon-373-blue">
 </p>
 
-_Last updated: **2026-12-17** · Showing **395** hackathons happening now or starting within 7 days._
+_Last updated: **2026-12-18** · Showing **373** hackathons happening now or starting within 7 days._
 
 ## 🔎 Want the ones further out?
 
@@ -59,10 +59,9 @@ event's own page. Found an error? [Let us know](https://www.hackathonradar.com/c
 | [Cloud Innovation Challenge](https://www.hackathonradar.com/database/hackathon/cloud-innovation-challenge-2026) 🎓 | Mar 3, 2026 – Dec 20, 2026 | Anywhere | 🌐 Online | $100 |
 | [DEMOKHE](https://www.hackathonradar.com/database/hackathon/demokhe-2026) 🎓 | Mar 24, 2026 – Mar 24, 2030 | Anywhere | 🌐 Online | — |
 | [Aurora Global Hackathon](https://www.hackathonradar.com/database/hackathon/aurora-global-hackathon-2026) 🎓 | Mar 31, 2026 – Apr 1, 2027 | Anywhere | 🌐 Online | $1,000 |
-| [Schmoooth Automators Challenge 2026](https://www.hackathonradar.com/database/hackathon/schmoooth-automators-challenge-2026) | Jun 19, 2026 – Dec 18, 2026 | Anywhere | 🌐 Online | — |
 | [Indradhanu: PCCOE International Grand Challenge 2026](https://www.hackathonradar.com/database/hackathon/indradhanu-pccoe-international-grand-challenge-2026) 🎓 | Jun 30, 2026 – Feb 14, 2027 | Pune, India | 📍 In-person | $2,400 |
-| [Hackonomics 2027](https://www.hackathonradar.com/database/hackathon/hackonomics-2027-2026) 🎓 | Jul 1, 2026 – Jun 1, 2027 | Anywhere | 🌐 Online | — |
 | [Hackonomics 2026](https://www.hackathonradar.com/database/hackathon/hackonomics-2026) 🎓 | Jul 1, 2026 – Jun 1, 2027 | Anywhere | 🌐 Online | $10 |
+| [Hackonomics 2027](https://www.hackathonradar.com/database/hackathon/hackonomics-2027-2026) 🎓 | Jul 1, 2026 – Jun 1, 2027 | Anywhere | 🌐 Online | — |
 | [hackFront India](https://www.hackathonradar.com/database/hackathon/hackfront-india-2026) | Jul 6, 2026 – Dec 27, 2026 | — | 🔀 Hybrid | — |
 | [Code for Humanity](https://www.hackathonradar.com/database/hackathon/code-for-humanity-2026) | Jul 16, 2026 – Jan 15, 2027 | Anywhere | 🌐 Online | — |
 | [Syntax Summit](https://www.hackathonradar.com/database/hackathon/syntax-summit-2026) | Jul 18, 2026 – Jan 14, 2027 | Anywhere | 🌐 Online | — |
@@ -87,10 +86,10 @@ event's own page. Found an error? [Let us know](https://www.hackathonradar.com/c
 | [The Pokémon Company - PTCG AI Battle Challenge Playground](https://www.hackathonradar.com/database/hackathon/the-pok-mon-company-ptcg-ai-battle-challenge-playground-2026) | Sep 29, 2026 – Jan 8, 2027 | Anywhere | 🌐 Online | — |
 | [NewYear X Thon 2K27](https://www.hackathonradar.com/database/hackathon/newyear-x-thon-2k27-2026) | Sep 29, 2026 – Dec 31, 2026 | Anywhere | 🌐 Online | $60 |
 | [TCU Hack Day](https://www.hackathonradar.com/database/hackathon/tcu-hack-day-2026) | Sep 29, 2026 – Jan 23, 2027 | Delhi, India | 🔀 Hybrid | — |
-| [Strategy Sprint \| TECHKRITI \| IIT KANPUR](https://www.hackathonradar.com/database/hackathon/strategy-sprint-techkriti-iit-kanpur-2026) | Sep 30, 2026 – Dec 31, 2026 | Kalyanpur, India | 📍 In-person | — |
 | [Craft N Code (Chattisgarh)](https://www.hackathonradar.com/database/hackathon/craft-n-code-chattisgarh-2026) 🎓 | Sep 30, 2026 – Feb 6, 2027 | Anywhere | 🌐 Online | $600 |
-| [Craft N Code (West Bengal)](https://www.hackathonradar.com/database/hackathon/craft-n-code-west-bengal-2026) 🎓 | Sep 30, 2026 – Feb 6, 2027 | Kolkata, India | 📍 In-person | $600 |
+| [Strategy Sprint \| TECHKRITI \| IIT KANPUR](https://www.hackathonradar.com/database/hackathon/strategy-sprint-techkriti-iit-kanpur-2026) | Sep 30, 2026 – Dec 31, 2026 | Kalyanpur, India | 📍 In-person | — |
 | [Product Challenge \| TECHKRITI \| IIT KANPUR](https://www.hackathonradar.com/database/hackathon/product-challenge-techkriti-iit-kanpur-2026) | Sep 30, 2026 – Dec 31, 2026 | Kalyanpur, India | 📍 In-person | — |
+| [Craft N Code (West Bengal)](https://www.hackathonradar.com/database/hackathon/craft-n-code-west-bengal-2026) 🎓 | Sep 30, 2026 – Feb 6, 2027 | Kolkata, India | 📍 In-person | $600 |
 | [Robo Race \| TECHKRITI \| IIT KANPUR](https://www.hackathonradar.com/database/hackathon/robo-race-techkriti-iit-kanpur-2026) | Oct 1, 2026 – Dec 31, 2026 | Kalyanpur, India | 📍 In-person | — |
 | [Drone Soccer \| TECHKRITI \| IIT KANPUR](https://www.hackathonradar.com/database/hackathon/drone-soccer-techkriti-iit-kanpur-2026) | Oct 1, 2026 – Dec 31, 2026 | Kalyanpur, India | 📍 In-person | — |
 | [Beat The Market \| TECHKRITI \| IIT KANPUR](https://www.hackathonradar.com/database/hackathon/beat-the-market-techkriti-iit-kanpur-2026) 🎓 | Oct 1, 2026 – Dec 31, 2026 | Kalyanpur, India | 📍 In-person | — |
@@ -131,19 +130,18 @@ event's own page. Found an error? [Let us know](https://www.hackathonradar.com/c
 | [Quasar 5.0: 36-Hour International Hackathon](https://www.hackathonradar.com/database/hackathon/quasar-5-0-36-hour-international-hackathon-2026) | Oct 22, 2026 – Jan 24, 2027 | Mumbai, India | 📍 In-person | $1,800 |
 | [Läänemaa x Raplamaa SI häkaton](https://www.hackathonradar.com/database/hackathon/l-nemaa-x-raplamaa-si-h-katon-2026) | Oct 26, 2026 – Jan 12, 2027 | Anywhere | 🌐 Online | — |
 | [Tartu linna SI häkaton](https://www.hackathonradar.com/database/hackathon/tartu-linna-si-h-katon-2026) | Oct 26, 2026 – Jan 30, 2027 | Anywhere | 🌐 Online | — |
-| [K Hacks 4.0](https://www.hackathonradar.com/database/hackathon/k-hacks-4-0-2026) 🎓 | Oct 26, 2026 – Dec 18, 2026 | Anywhere | 🌐 Online | $7,200 |
 | [Codegeist 2026: Build with context. Ship with confidence.](https://www.hackathonradar.com/database/hackathon/codegeist-2026-build-with-context-ship-with-confidence) | Oct 27, 2026 – Dec 22, 2026 | Anywhere | 🌐 Online | $120,000 |
 | [Pixels To Prognosis](https://www.hackathonradar.com/database/hackathon/pixels-to-prognosis-2026) 🎓 | Oct 27, 2026 – Jan 4, 2027 | Anywhere | 🌐 Online | $420 |
-| [Reverse Coding X](https://www.hackathonradar.com/database/hackathon/reverse-coding-x-2026) 🎓 | Oct 27, 2026 – Jan 5, 2027 | Chennai, India | 🔀 Hybrid | $840 |
 | [NeuroHack](https://www.hackathonradar.com/database/hackathon/neurohack-2026) 🎓 | Oct 27, 2026 – Jan 6, 2027 | Chennai, India | 🔀 Hybrid | $960 |
 | [Shaastra Aerial Robotics Challenge](https://www.hackathonradar.com/database/hackathon/shaastra-aerial-robotics-challenge-2026) | Oct 27, 2026 – Jan 5, 2027 | Chennai, India | 🔀 Hybrid | $1,500 |
 | [CTF - Capture The Flag](https://www.hackathonradar.com/database/hackathon/ctf-capture-the-flag-2026) | Oct 27, 2026 – Jan 6, 2027 | Anywhere | 🌐 Online | $720 |
+| [Reverse Coding X](https://www.hackathonradar.com/database/hackathon/reverse-coding-x-2026) 🎓 | Oct 27, 2026 – Jan 5, 2027 | Chennai, India | 🔀 Hybrid | $840 |
 | [Rovermaggedon](https://www.hackathonradar.com/database/hackathon/rovermaggedon-2026) 🎓 | Oct 28, 2026 – Jan 4, 2027 | Chennai, India | 🔀 Hybrid | $480 |
 | [Rack It Up 2026: 48-Hour Online Hackathon by Rack'Em](https://www.hackathonradar.com/database/hackathon/rack-it-up-2026-48-hour-online-hackathon-by-rack-em) | Oct 29, 2026 – Dec 20, 2026 | Anywhere | 🌐 Online | $36 |
 | [All-Ukrainian Engineering Hackathon SmaRTF: SMART MILITARY ELECTRONICS 5.0](https://www.hackathonradar.com/database/hackathon/all-ukrainian-engineering-hackathon-smartf-smart-military-el-2026) | Oct 30, 2026 – Jan 30, 2027 | Anywhere | 🌐 Online | $2,000 |
-| [SHAASTRA 2027](https://www.hackathonradar.com/database/hackathon/shaastra-2027-2026) 🎓 | Oct 30, 2026 – Jan 5, 2027 | Chennai, India | 🔀 Hybrid | $900 |
-| [Technova 2027](https://www.hackathonradar.com/database/hackathon/technova-2027-2026) | Oct 30, 2026 – Jan 6, 2027 | Mumbai, India | 📍 In-person | — |
 | [CPP - Competitive Programming Potpourri](https://www.hackathonradar.com/database/hackathon/cpp-competitive-programming-potpourri-2026) 🎓 | Oct 30, 2026 – Jan 5, 2027 | Chennai, India | 🔀 Hybrid | $600 |
+| [Technova 2027](https://www.hackathonradar.com/database/hackathon/technova-2027-2026) | Oct 30, 2026 – Jan 6, 2027 | Mumbai, India | 📍 In-person | — |
+| [SHAASTRA 2027](https://www.hackathonradar.com/database/hackathon/shaastra-2027-2026) 🎓 | Oct 30, 2026 – Jan 5, 2027 | Chennai, India | 🔀 Hybrid | $900 |
 | [Incpetrix 3.0](https://www.hackathonradar.com/database/hackathon/incpetrix-3-0-2026) | Oct 31, 2026 – Feb 20, 2027 | Bengaluru, India | 🔀 Hybrid | $3,000 |
 | [Central India Hackathon 4.0](https://www.hackathonradar.com/database/hackathon/central-india-hackathon-4-0-2026) 🎓 | Oct 31, 2026 – Jan 23, 2027 | Nagpur, India | 📍 In-person | $1,200 |
 | [Craftable 3D Website Challenge](https://www.hackathonradar.com/database/hackathon/craftable-3d-website-challenge-2026) | Nov 1, 2026 – Dec 31, 2026 | Anywhere | 🌐 Online | $10 |
@@ -158,27 +156,27 @@ event's own page. Found an error? [Let us know](https://www.hackathonradar.com/c
 | [PhysTech 2027: Physical Activity and Technology Hack Day](https://www.hackathonradar.com/database/hackathon/phystech-2027-physical-activity-and-technology-hack-day-2026) | Nov 4, 2026 – Jun 26, 2027 | Anywhere | 🌐 Online | — |
 | [HackZ'26](https://www.hackathonradar.com/database/hackathon/hackz-26-2026) 🎓 | Nov 5, 2026 – Jan 30, 2027 | Anywhere | 🌐 Online | $2,196 |
 | [Inceptrix 3.0](https://www.hackathonradar.com/database/hackathon/inceptrix-3-0-2026) 🎓 | Nov 5, 2026 – Dec 24, 2026 | Anywhere | 🌐 Online | $3,000 |
+| [Nexathon : Next Gen Hackathon](https://www.hackathonradar.com/database/hackathon/nexathon-next-gen-hackathon-2026) 🎓 | Nov 5, 2026 – Dec 24, 2026 | Anywhere | 🌐 Online | — |
 | [Overclock](https://www.hackathonradar.com/database/hackathon/overclock-2026) 🎓 | Nov 5, 2026 – Jan 30, 2027 | Navi Mumbai, India | 📍 In-person | $900 |
 | [AI Vibeathon 2026 \| PromptWars × Echo Engineers](https://www.hackathonradar.com/database/hackathon/ai-vibeathon-2026-promptwars-echo-engineers) | Nov 5, 2026 – Dec 19, 2026 | Delhi, India | 🔀 Hybrid | $600 |
 | [Hacksmart 2.0](https://www.hackathonradar.com/database/hackathon/hacksmart-2-0-2026) | Nov 5, 2026 – Feb 14, 2027 | Gurugram, India | 🔀 Hybrid | $4,440 |
-| [Nexathon : Next Gen Hackathon](https://www.hackathonradar.com/database/hackathon/nexathon-next-gen-hackathon-2026) 🎓 | Nov 5, 2026 – Dec 24, 2026 | Anywhere | 🌐 Online | — |
 | [Protocol Zero: Boot \| Hack \| CTF](https://www.hackathonradar.com/database/hackathon/protocol-zero-boot-hack-ctf-2026) 🎓 | Nov 5, 2026 – Mar 12, 2027 | Chennai, India | 🔀 Hybrid | $12,000 |
 | [Seed Hackathon 2026](https://www.hackathonradar.com/database/hackathon/seed-hackathon-2026) | Nov 6, 2026 – Dec 22, 2026 | Anywhere | 🌐 Online | $1,200 |
-| [SQL Mania](https://www.hackathonradar.com/database/hackathon/sql-mania-2026) 🎓 | Nov 6, 2026 – Mar 5, 2027 | Pune, India | 📍 In-person | $144 |
-| [Crackhunt](https://www.hackathonradar.com/database/hackathon/crackhunt-2026) | Nov 6, 2026 – Mar 5, 2027 | Anywhere | 🌐 Online | $120 |
-| [Galuxium Nexus V3: The Global AI, Autonomous Systems & Venture SaaS Championship](https://www.hackathonradar.com/database/hackathon/galuxium-nexus-v3-the-global-ai-autonomous-systems-and-ventu-2026) | Nov 6, 2026 – Jul 30, 2027 | Anywhere | 🌐 Online | $18,000 |
 | [Code Red](https://www.hackathonradar.com/database/hackathon/code-red-2026) | Nov 6, 2026 – Mar 6, 2027 | Pune, India | 🔀 Hybrid | $144 |
-| [Ethon](https://www.hackathonradar.com/database/hackathon/ethon-2026) | Nov 6, 2026 – Mar 5, 2027 | Pune, India | 📍 In-person | $72 |
 | [Solidworks](https://www.hackathonradar.com/database/hackathon/solidworks-2026) 🎓 | Nov 6, 2026 – Mar 4, 2027 | Anywhere | 🌐 Online | — |
+| [Ethon](https://www.hackathonradar.com/database/hackathon/ethon-2026) | Nov 6, 2026 – Mar 5, 2027 | Pune, India | 📍 In-person | $72 |
 | [Project Jupyter](https://www.hackathonradar.com/database/hackathon/project-jupyter-2026-faa4) | Nov 6, 2026 – Mar 13, 2027 | Anywhere | 🌐 Online | $360 |
+| [Crackhunt](https://www.hackathonradar.com/database/hackathon/crackhunt-2026) | Nov 6, 2026 – Mar 5, 2027 | Anywhere | 🌐 Online | $120 |
+| [SQL Mania](https://www.hackathonradar.com/database/hackathon/sql-mania-2026) 🎓 | Nov 6, 2026 – Mar 5, 2027 | Pune, India | 📍 In-person | $144 |
+| [Galuxium Nexus V3: The Global AI, Autonomous Systems & Venture SaaS Championship](https://www.hackathonradar.com/database/hackathon/galuxium-nexus-v3-the-global-ai-autonomous-systems-and-ventu-2026) | Nov 6, 2026 – Jul 30, 2027 | Anywhere | 🌐 Online | $18,000 |
 | [SLAY HACKS](https://www.hackathonradar.com/database/hackathon/slay-hacks-2026) | Nov 7, 2026 – Dec 25, 2026 | Anywhere | 🌐 Online | $4,500 |
 | [HackKumbh 2026 : Tech For Humanity](https://www.hackathonradar.com/database/hackathon/hackkumbh-2026-tech-for-humanity) 🎓 | Nov 7, 2026 – Dec 19, 2026 | Nagpur, India | 📍 In-person | $2,700 |
 | [AI Vibeathon 2026: 24-Hour AI Hackathon](https://www.hackathonradar.com/database/hackathon/ai-vibeathon-2026-24-hour-ai-hackathon) | Nov 7, 2026 – Dec 20, 2026 | Anywhere | 🌐 Online | $1,200 |
 | [OrbitX - Premier Hackathon by Cosmos: The Science Club](https://www.hackathonradar.com/database/hackathon/orbitx-premier-hackathon-by-cosmos-the-science-club-2026) | Nov 8, 2026 – Jan 15, 2027 | Jaipur, India | 🔀 Hybrid | $300 |
 | [Hackrush 2026](https://www.hackathonradar.com/database/hackathon/hackrush-2026) 🎓 | Nov 8, 2026 – Dec 30, 2026 | Anywhere | 🌐 Online | — |
-| [She Code](https://www.hackathonradar.com/database/hackathon/she-code-2026-2c4a) | Nov 8, 2026 – Mar 6, 2027 | Pune, India | 🔀 Hybrid | $180 |
 | [CSS Battle](https://www.hackathonradar.com/database/hackathon/css-battle-2026-02cf) | Nov 8, 2026 – Mar 1, 2027 | Anywhere | 🌐 Online | $180 |
 | [IDEATHON- FutureX: Innovating for Global Challenges](https://www.hackathonradar.com/database/hackathon/ideathon-futurex-innovating-for-global-challenges-2026) 🎓 | Nov 8, 2026 – Dec 19, 2026 | Anywhere | 🌐 Online | — |
+| [She Code](https://www.hackathonradar.com/database/hackathon/she-code-2026-2c4a) | Nov 8, 2026 – Mar 6, 2027 | Pune, India | 🔀 Hybrid | $180 |
 | [Build for Earth](https://www.hackathonradar.com/database/hackathon/build-for-earth-2026) 🎓 | Nov 8, 2026 – Jan 16, 2027 | Anywhere | 🌐 Online | — |
 | [AMD Global Physical AI Behavioral Safety Challenge](https://www.hackathonradar.com/database/hackathon/amd-global-physical-ai-behavioral-safety-challenge-2026) | Nov 9, 2026 – Feb 14, 2027 | Anywhere | 🌐 Online | $10,000 |
 | [Google - Agent Harness on Physical-Engineering's Last Exam](https://www.hackathonradar.com/database/hackathon/google-agent-harness-on-physical-engineering-s-last-exam-2026) | Nov 9, 2026 – Jan 5, 2027 | Anywhere | 🌐 Online | $400,000 |
@@ -191,9 +189,9 @@ event's own page. Found an error? [Let us know](https://www.hackathonradar.com/c
 | [TelcoRetrieve Challenge: Unlocking Telco Knowledge](https://www.hackathonradar.com/database/hackathon/telcoretrieve-challenge-unlocking-telco-knowledge-2026) | Nov 13, 2026 – Jan 13, 2027 | Anywhere | 🌐 Online | $27,000 |
 | [Codathon \| #1 Global Coding Contest](https://www.hackathonradar.com/database/hackathon/codathon-1-global-coding-contest-2026) 🎓 | Nov 13, 2026 – Jan 23, 2027 | Anywhere | 🌐 Online | $360 |
 | [Mantrastra](https://www.hackathonradar.com/database/hackathon/mantrastra-2026) 🎓 | Nov 13, 2026 – Dec 26, 2026 | Gorakhpur, India | 📍 In-person | $144 |
-| [Hackathon](https://www.hackathonradar.com/database/hackathon/hackathon-2026-9958) 🎓 | Nov 14, 2026 – Dec 20, 2026 | Columbus, United States | 📍 In-person | $960 |
 | [OpenCode 2026](https://www.hackathonradar.com/database/hackathon/opencode-2026) 🎓 | Nov 14, 2026 – Jan 16, 2027 | Anywhere | 🌐 Online | $960 |
 | [Hack The Hardware](https://www.hackathonradar.com/database/hackathon/hack-the-hardware-2026) | Nov 14, 2026 – Dec 20, 2026 | Nagpur, India | 📍 In-person | $840 |
+| [Hackathon](https://www.hackathonradar.com/database/hackathon/hackathon-2026-9958) 🎓 | Nov 14, 2026 – Dec 20, 2026 | Columbus, United States | 📍 In-person | $960 |
 | [ELU Build](https://www.hackathonradar.com/database/hackathon/elu-build-2026) | Nov 14, 2026 – Dec 25, 2026 | Anywhere | 🌐 Online | — |
 | [Nurn 2026 – National Innovation & Technology Challenge](https://www.hackathonradar.com/database/hackathon/nurn-2026-national-innovation-and-technology-challenge) 🎓 | Nov 14, 2026 – Feb 10, 2027 | Anywhere | 🌐 Online | — |
 | [AlgoUtsav 2027](https://www.hackathonradar.com/database/hackathon/algoutsav-2027-2026) 🎓 | Nov 14, 2026 – Jan 24, 2027 | Raurkela, India | 🔀 Hybrid | $3,000 |
@@ -201,129 +199,126 @@ event's own page. Found an error? [Let us know](https://www.hackathonradar.com/c
 | [Skill Hackathon 2027](https://www.hackathonradar.com/database/hackathon/skill-hackathon-2027-2026) 🎓 | Nov 15, 2026 – Feb 23, 2027 | Indore, India | 📍 In-person | $3,600 |
 | [Code Relay 5.0](https://www.hackathonradar.com/database/hackathon/code-relay-5-0-2026) | Nov 15, 2026 – Jan 17, 2027 | Bhubaneswar, India | 🔀 Hybrid | $3,720 |
 | [unihacks](https://www.hackathonradar.com/database/hackathon/unihacks-2026) 🎓 | Nov 15, 2026 – Jan 25, 2027 | Anywhere | 🌐 Online | — |
-| [Protothon 2K26](https://www.hackathonradar.com/database/hackathon/protothon-2k26-2026) 🎓 | Nov 16, 2026 – Jan 8, 2027 | Chennai, India | 📍 In-person | — |
 | [Buildathon: AI Hackathon](https://www.hackathonradar.com/database/hackathon/buildathon-ai-hackathon-2026) 🎓 | Nov 16, 2026 – Dec 24, 2026 | Chennai, India | 📍 In-person | $156 |
+| [Protothon 2K26](https://www.hackathonradar.com/database/hackathon/protothon-2k26-2026) 🎓 | Nov 16, 2026 – Jan 8, 2027 | Chennai, India | 📍 In-person | — |
 | [HireveinAI Ideathon 2026](https://www.hackathonradar.com/database/hackathon/hireveinai-ideathon-2026) | Nov 17, 2026 – Dec 25, 2026 | Anywhere | 🌐 Online | $10,000 |
 | [CodeUnited India - National Hackathon](https://www.hackathonradar.com/database/hackathon/codeunited-india-national-hackathon-2026) | Nov 17, 2026 – Dec 27, 2026 | Anywhere | 🌐 Online | — |
 | [Hack Uttar Pradesh 2026](https://www.hackathonradar.com/database/hackathon/hack-uttar-pradesh-2026) | Nov 17, 2026 – Jan 17, 2027 | Kanpur, India | 🔀 Hybrid | $4,980 |
-| [Codathon](https://www.hackathonradar.com/database/hackathon/codathon-2026) | Nov 17, 2026 – Dec 17, 2026 | Matunga, India | 📍 In-person | — |
 | [The Algo of Delhi 2026 – National Hackathon by Al Glory Thm](https://www.hackathonradar.com/database/hackathon/the-algo-of-delhi-2026-national-hackathon-by-al-glory-thm) 🎓 | Nov 17, 2026 – Jan 30, 2027 | Delhi, India | 📍 In-person | — |
 | [Cloud9 x JetBrains: Sky's The Limit Hackathon 2026](https://www.hackathonradar.com/database/hackathon/cloud9-x-jetbrains-sky-s-the-limit-hackathon-2026) | Nov 17, 2026 – Jan 12, 2027 | Anywhere | 🌐 Online | $25,000 |
 | [SMU 13th Lee Kuan Yew Global Business Plan Competition (LKYGBPC)](https://www.hackathonradar.com/database/hackathon/smu-13th-lee-kuan-yew-global-business-plan-competition-lkygb-2026) | Nov 18, 2026 – Mar 31, 2027 | Anywhere | 🌐 Online | — |
 | [Santa 2026 - The Elf Calculator](https://www.hackathonradar.com/database/hackathon/santa-2026-the-elf-calculator) | Nov 18, 2026 – Jan 28, 2027 | Anywhere | 🌐 Online | $50,000 |
 | [Build with AI - Pico Space Program](https://www.hackathonradar.com/database/hackathon/build-with-ai-pico-space-program-2026) | Nov 18, 2026 – Feb 1, 2027 | Anywhere | 🌐 Online | $51,000 |
 | [AWS Partnerships re:Imagined - Agents and Automations Hackathon](https://www.hackathonradar.com/database/hackathon/aws-partnerships-re-imagined-agents-and-automations-hackatho-2026) | Nov 18, 2026 – Jan 20, 2027 | Anywhere | 🌐 Online | $40,000 |
-| [BIOFORGE 2026 – Interdisciplinary Healthcare Innovation Hackathon](https://www.hackathonradar.com/database/hackathon/bioforge-2026-interdisciplinary-healthcare-innovation-hackat) 🎓 | Nov 18, 2026 – Dec 30, 2026 | Bengaluru, India | 🔀 Hybrid | — |
 | [CodeWarriors India 2026 - National Hackathon](https://www.hackathonradar.com/database/hackathon/codewarriors-india-2026-national-hackathon) | Nov 18, 2026 – Dec 27, 2026 | Anywhere | 🌐 Online | — |
+| [BIOFORGE 2026 – Interdisciplinary Healthcare Innovation Hackathon](https://www.hackathonradar.com/database/hackathon/bioforge-2026-interdisciplinary-healthcare-innovation-hackat) 🎓 | Nov 18, 2026 – Dec 30, 2026 | Bengaluru, India | 🔀 Hybrid | — |
 | [Rajasthan Police Hackathon 2026](https://www.hackathonradar.com/database/hackathon/rajasthan-police-hackathon-2026) | Nov 18, 2026 – Dec 29, 2026 | Jaipur, India | 📍 In-person | $6,000 |
+| [Pi Next Hackathon 2026](https://www.hackathonradar.com/database/hackathon/pi-next-hackathon-2026) | Nov 19, 2026 – Jan 6, 2027 | Anywhere | 🌐 Online | $200,000 |
 | [India AI Open 2026: Free AI Talent Contest for Students and Engineers](https://www.hackathonradar.com/database/hackathon/india-ai-open-2026-free-ai-talent-contest-for-students-and-e) | Nov 19, 2026 – Dec 26, 2026 | Anywhere | 🌐 Online | $1,440 |
+| [AWS Winter League 2026](https://www.hackathonradar.com/database/hackathon/aws-winter-league-2026) | Nov 19, 2026 – Dec 25, 2026 | Anywhere | 🌐 Online | — |
 | [Apex CTF](https://www.hackathonradar.com/database/hackathon/apex-ctf-2026) 🎓 | Nov 19, 2026 – Dec 20, 2026 | Anywhere | 🌐 Online | $6,000 |
 | [Buildfest 2026](https://www.hackathonradar.com/database/hackathon/buildfest-2026) 🎓 | Nov 19, 2026 – Dec 28, 2026 | Anywhere | 🌐 Online | — |
-| [AWS Winter League 2026](https://www.hackathonradar.com/database/hackathon/aws-winter-league-2026) | Nov 19, 2026 – Dec 25, 2026 | Anywhere | 🌐 Online | — |
 | [CircuitX](https://www.hackathonradar.com/database/hackathon/circuitx-2026) 🎓 | Nov 19, 2026 – Dec 20, 2026 | Bengaluru, India | 📍 In-person | $480 |
 | [Tauras by Revat: Crypto Trading Hackathon \| Prove Your Edge, Then Trade It Live](https://www.hackathonradar.com/database/hackathon/tauras-by-revat-crypto-trading-hackathon-prove-your-edge-the-2026) | Nov 19, 2026 – Mar 20, 2027 | Anywhere | 🌐 Online | $1,250 |
 | [REFRACT 1.0 Hackathon](https://www.hackathonradar.com/database/hackathon/refract-1-0-hackathon-2026) | Nov 20, 2026 – Jan 31, 2027 | Kolkata, India | 🔀 Hybrid | $540 |
-| [Mogoj Dholai](https://www.hackathonradar.com/database/hackathon/mogoj-dholai-2026) 🎓 | Nov 20, 2026 – Dec 19, 2026 | Kolkata, India | 🔀 Hybrid | $72 |
-| [Claude Build Challenge 2026](https://www.hackathonradar.com/database/hackathon/claude-build-challenge-2026) | Nov 20, 2026 – Dec 25, 2026 | Anywhere | 🌐 Online | — |
-| [Hojohborolo](https://www.hackathonradar.com/database/hackathon/hojohborolo-2026) | Nov 20, 2026 – Dec 19, 2026 | Kolkata, India | 🔀 Hybrid | $72 |
-| [Data Nilaam](https://www.hackathonradar.com/database/hackathon/data-nilaam-2026) 🎓 | Nov 20, 2026 – Dec 19, 2026 | Kolkata, India | 🔀 Hybrid | $72 |
 | [OpenVerse '26](https://www.hackathonradar.com/database/hackathon/openverse-26-2026) 🎓 | Nov 20, 2026 – Jan 1, 2027 | Anywhere | 🌐 Online | $60 |
+| [Claude Build Challenge 2026](https://www.hackathonradar.com/database/hackathon/claude-build-challenge-2026) | Nov 20, 2026 – Dec 25, 2026 | Anywhere | 🌐 Online | — |
+| [Mogoj Dholai](https://www.hackathonradar.com/database/hackathon/mogoj-dholai-2026) 🎓 | Nov 20, 2026 – Dec 19, 2026 | Kolkata, India | 🔀 Hybrid | $72 |
+| [Data Nilaam](https://www.hackathonradar.com/database/hackathon/data-nilaam-2026) 🎓 | Nov 20, 2026 – Dec 19, 2026 | Kolkata, India | 🔀 Hybrid | $72 |
+| [Hojohborolo](https://www.hackathonradar.com/database/hackathon/hojohborolo-2026) | Nov 20, 2026 – Dec 19, 2026 | Kolkata, India | 🔀 Hybrid | $72 |
 | [Homingo Hack Days: Online AI Hackathon](https://www.hackathonradar.com/database/hackathon/homingo-hack-days-online-ai-hackathon-2026) | Nov 21, 2026 – Dec 19, 2026 | Anywhere | 🌐 Online | $60 |
 | [Hack 2027](https://www.hackathonradar.com/database/hackathon/hack-2027-2026) 🎓 | Nov 22, 2026 – Jan 20, 2027 | Chennai, India | 🔀 Hybrid | — |
-| [CodeEncoders India 2026 — National Hackathon](https://www.hackathonradar.com/database/hackathon/codeencoders-india-2026-national-hackathon) | Nov 22, 2026 – Dec 18, 2026 | Anywhere | 🌐 Online | — |
 | [Global Perceive Drawing Challenge](https://www.hackathonradar.com/database/hackathon/global-perceive-drawing-challenge-2026) | Nov 23, 2026 – Dec 20, 2026 | Anywhere | 🌐 Online | $50 |
 | [Adaptics - Open Innovation Hackathon](https://www.hackathonradar.com/database/hackathon/adaptics-open-innovation-hackathon-2026) | Nov 23, 2026 – Dec 22, 2026 | Anywhere | 🌐 Online | $66 |
-| [Parallax Hackathon 2026](https://www.hackathonradar.com/database/hackathon/parallax-hackathon-2026) | Nov 23, 2026 – Dec 20, 2026 | Anywhere | 🌐 Online | — |
-| [TryHackingMe Hackathon](https://www.hackathonradar.com/database/hackathon/tryhackingme-hackathon-2026) | Nov 23, 2026 – Dec 19, 2026 | Anywhere | 🌐 Online | — |
 | [Bharat Academix Global Innovatex 2027](https://www.hackathonradar.com/database/hackathon/bharat-academix-global-innovatex-2027-2026) | Nov 23, 2026 – Jan 3, 2027 | Anywhere | 🌐 Online | $1,082 |
-| [HackNexus’27](https://www.hackathonradar.com/database/hackathon/hacknexus-27-2026) 🎓 | Nov 23, 2026 – Jan 26, 2027 | Coimbatore, India | 📍 In-person | $270 |
+| [TryHackingMe Hackathon](https://www.hackathonradar.com/database/hackathon/tryhackingme-hackathon-2026) | Nov 23, 2026 – Dec 19, 2026 | Anywhere | 🌐 Online | — |
 | [HackxCraft – 6-House House-Based Coding Challenge](https://www.hackathonradar.com/database/hackathon/hackxcraft-6-house-house-based-coding-challenge-2026) | Nov 23, 2026 – Dec 26, 2026 | Bhopal, India | 📍 In-person | $444 |
+| [HackNexus’27](https://www.hackathonradar.com/database/hackathon/hacknexus-27-2026) 🎓 | Nov 23, 2026 – Jan 26, 2027 | Coimbatore, India | 📍 In-person | $270 |
+| [Parallax Hackathon 2026](https://www.hackathonradar.com/database/hackathon/parallax-hackathon-2026) | Nov 23, 2026 – Dec 20, 2026 | Anywhere | 🌐 Online | — |
 | [Generalist Gaming Agent](https://www.hackathonradar.com/database/hackathon/generalist-gaming-agent-2026) | Nov 23, 2026 – Mar 1, 2027 | Anywhere | 🌐 Online | $50,000 |
 | [Gnome Tavern Hackathon \| Gno.land](https://www.hackathonradar.com/database/hackathon/gnome-tavern-hackathon-gno-land-2026) | Nov 24, 2026 – Dec 18, 2026 | Anywhere | 🌐 Online | $40,000 |
 | [Hack Sangram](https://www.hackathonradar.com/database/hackathon/hack-sangram-2026) 🎓 | Nov 24, 2026 – Dec 20, 2026 | Kolkata, India | 📍 In-person | $120 |
 | [CodePulse 48 - National Hackathon](https://www.hackathonradar.com/database/hackathon/codepulse-48-national-hackathon-2026) | Nov 24, 2026 – Dec 29, 2026 | Anywhere | 🌐 Online | — |
-| [UNIVION: CHRONOS DE NOVO](https://www.hackathonradar.com/database/hackathon/univion-chronos-de-novo-2026) 🎓 | Nov 24, 2026 – Jan 16, 2027 | Delhi, India | 🔀 Hybrid | — |
 | [AI CodeStorm 2026](https://www.hackathonradar.com/database/hackathon/ai-codestorm-2026) | Nov 24, 2026 – Jan 30, 2027 | Anywhere | 🌐 Online | $288 |
-| [Infriqa Design. Build. Operate. Challenge](https://www.hackathonradar.com/database/hackathon/infriqa-design-build-operate-challenge-2026) | Nov 25, 2026 – Dec 19, 2026 | Anywhere | 🌐 Online | $60 |
-| [Finance Next Hackathon 2026](https://www.hackathonradar.com/database/hackathon/finance-next-hackathon-2026) | Nov 25, 2026 – Jan 29, 2027 | Anywhere | 🌐 Online | $288 |
-| [Tech Eximius 3.0](https://www.hackathonradar.com/database/hackathon/tech-eximius-3-0-2026) | Nov 25, 2026 – Feb 3, 2027 | Delhi, India | 📍 In-person | — |
+| [UNIVION: CHRONOS DE NOVO](https://www.hackathonradar.com/database/hackathon/univion-chronos-de-novo-2026) 🎓 | Nov 24, 2026 – Jan 16, 2027 | Delhi, India | 🔀 Hybrid | — |
 | [InteractUp Nexus National Hackathon](https://www.hackathonradar.com/database/hackathon/interactup-nexus-national-hackathon-2026) | Nov 25, 2026 – Dec 30, 2026 | Anywhere | 🌐 Online | $600 |
+| [Infriqa Design. Build. Operate. Challenge](https://www.hackathonradar.com/database/hackathon/infriqa-design-build-operate-challenge-2026) | Nov 25, 2026 – Dec 19, 2026 | Anywhere | 🌐 Online | $60 |
+| [Tech Eximius 3.0](https://www.hackathonradar.com/database/hackathon/tech-eximius-3-0-2026) | Nov 25, 2026 – Feb 3, 2027 | Delhi, India | 📍 In-person | — |
+| [Finance Next Hackathon 2026](https://www.hackathonradar.com/database/hackathon/finance-next-hackathon-2026) | Nov 25, 2026 – Jan 29, 2027 | Anywhere | 🌐 Online | $288 |
 | [CodeAtScale - National Hackathon](https://www.hackathonradar.com/database/hackathon/codeatscale-national-hackathon-2026) | Nov 26, 2026 – Jan 7, 2027 | Anywhere | 🌐 Online | — |
 | [2026 Bittensor Global Hackathon](https://www.hackathonradar.com/database/hackathon/2026-bittensor-global-hackathon) | Nov 26, 2026 – Jan 12, 2027 | Anywhere | 🌐 Online | $17,000 |
-| [Craft N Code (Bihar)](https://www.hackathonradar.com/database/hackathon/craft-n-code-bihar-2026) 🎓 | Nov 26, 2026 – Feb 6, 2027 | Anywhere | 🌐 Online | $600 |
 | [Craft N Code (Jharkhand)](https://www.hackathonradar.com/database/hackathon/craft-n-code-jharkhand-2026) 🎓 | Nov 26, 2026 – Feb 6, 2027 | Anywhere | 🌐 Online | $600 |
 | [ActTrident AI Hackathon 2026](https://www.hackathonradar.com/database/hackathon/acttrident-ai-hackathon-2026) | Nov 26, 2026 – Dec 20, 2026 | Anywhere | 🌐 Online | $780 |
+| [Kalpa 2026: Deep Tech Hackathon](https://www.hackathonradar.com/database/hackathon/kalpa-2026-deep-tech-hackathon) | Nov 26, 2026 – Jan 24, 2027 | Anywhere | 🌐 Online | $5,400 |
+| [Craft N Code (Madhya Pradesh)](https://www.hackathonradar.com/database/hackathon/craft-n-code-madhya-pradesh-2026) 🎓 | Nov 26, 2026 – Feb 6, 2027 | Anywhere | 🌐 Online | $600 |
+| [Craft N Code (Bihar)](https://www.hackathonradar.com/database/hackathon/craft-n-code-bihar-2026) 🎓 | Nov 26, 2026 – Feb 6, 2027 | Anywhere | 🌐 Online | $600 |
 | [Craft N Code (Andhra Pradesh)](https://www.hackathonradar.com/database/hackathon/craft-n-code-andhra-pradesh-2026) 🎓 | Nov 26, 2026 – Feb 6, 2027 | Anywhere | 🌐 Online | $600 |
 | [Craft N Code (Punjab)](https://www.hackathonradar.com/database/hackathon/craft-n-code-punjab-2026) 🎓 | Nov 26, 2026 – Feb 6, 2027 | Anywhere | 🌐 Online | $600 |
 | [AI Agent Development & Enhancement Hackathon](https://www.hackathonradar.com/database/hackathon/ai-agent-development-and-enhancement-hackathon-2026) | Nov 26, 2026 – Dec 18, 2026 | Anywhere | 🌐 Online | $288 |
-| [Kalpa 2026: Deep Tech Hackathon](https://www.hackathonradar.com/database/hackathon/kalpa-2026-deep-tech-hackathon) | Nov 26, 2026 – Jan 24, 2027 | Anywhere | 🌐 Online | $5,400 |
-| [Craft N Code (Madhya Pradesh)](https://www.hackathonradar.com/database/hackathon/craft-n-code-madhya-pradesh-2026) 🎓 | Nov 26, 2026 – Feb 6, 2027 | Anywhere | 🌐 Online | $600 |
 | [AI Agents for RAN Challenge](https://www.hackathonradar.com/database/hackathon/ai-agents-for-ran-challenge-2026) | Nov 27, 2026 – Feb 5, 2027 | Anywhere | 🌐 Online | $32,400 |
 | [BuildWithBold India 2026 - National Hackathon](https://www.hackathonradar.com/database/hackathon/buildwithbold-india-2026-national-hackathon) | Nov 27, 2026 – Jan 7, 2027 | Anywhere | 🌐 Online | — |
-| [NullOrigin: Beyond the Earth CTF \| CyberHX International Space Cybersecurity Challenge 2027](https://www.hackathonradar.com/database/hackathon/nullorigin-beyond-the-earth-ctf-cyberhx-international-space-2026) | Nov 27, 2026 – Feb 27, 2027 | Anywhere | 🌐 Online | — |
 | [DSA WAR](https://www.hackathonradar.com/database/hackathon/dsa-war-2026) 🎓 | Nov 27, 2026 – Jan 9, 2027 | Anywhere | 🌐 Online | — |
-| [Craft N Code (UP)](https://www.hackathonradar.com/database/hackathon/craft-n-code-up-2026) 🎓 | Nov 27, 2026 – Feb 6, 2027 | Anywhere | 🌐 Online | $600 |
+| [NullOrigin: Beyond the Earth CTF \| CyberHX International Space Cybersecurity Challenge 2027](https://www.hackathonradar.com/database/hackathon/nullorigin-beyond-the-earth-ctf-cyberhx-international-space-2026) | Nov 27, 2026 – Feb 27, 2027 | Anywhere | 🌐 Online | — |
 | [Kairos 2027](https://www.hackathonradar.com/database/hackathon/kairos-2027-2026) 🎓 | Nov 27, 2026 – Dec 28, 2026 | Gandhi Nagar, India | 📍 In-person | — |
+| [Craft N Code (UP)](https://www.hackathonradar.com/database/hackathon/craft-n-code-up-2026) 🎓 | Nov 27, 2026 – Feb 6, 2027 | Anywhere | 🌐 Online | $600 |
 | [Genisys](https://www.hackathonradar.com/database/hackathon/genisys-2026) | Nov 28, 2026 – Jan 17, 2027 | Anywhere | 🌐 Online | — |
-| [Innovate for Impact](https://www.hackathonradar.com/database/hackathon/innovate-for-impact-2026) 🎓 | Nov 29, 2026 – Dec 18, 2026 | Anywhere | 🌐 Online | — |
 | [HACKRISE'26](https://www.hackathonradar.com/database/hackathon/hackrise-26-2026) 🎓 | Nov 29, 2026 – Jan 31, 2027 | Anywhere | 🌐 Online | $12 |
 | [Global Open source competition (Elite Coders Winter of Code)](https://www.hackathonradar.com/database/hackathon/global-open-source-competition-elite-coders-winter-of-code-2026) | Nov 29, 2026 – Dec 31, 2026 | Anywhere | 🌐 Online | — |
 | [GENESIS 6](https://www.hackathonradar.com/database/hackathon/genesis-6-2026) 🎓 | Nov 29, 2026 – Mar 6, 2027 | Pune Division, India | 🔀 Hybrid | $720 |
 | [Protocol-03](https://www.hackathonradar.com/database/hackathon/protocol-03-2026) | Nov 29, 2026 – Dec 19, 2026 | Anywhere | 🌐 Online | — |
+| [NOC Zero: Learn. Build. Fix.](https://www.hackathonradar.com/database/hackathon/noc-zero-learn-build-fix-2026) 🎓 | Nov 29, 2026 – Jan 5, 2027 | Chennai, India | 📍 In-person | — |
 | [Smart Mobility Innovation Challenge 2026](https://www.hackathonradar.com/database/hackathon/smart-mobility-innovation-challenge-2026) 🎓 | Nov 29, 2026 – Dec 21, 2026 | Pune, India | 📍 In-person | $264 |
 | [Odisha Energy Innovation Challenge & Hackathon 2027](https://www.hackathonradar.com/database/hackathon/odisha-energy-innovation-challenge-and-hackathon-2027-2026) | Nov 29, 2026 – Dec 22, 2026 | Anywhere | 🌐 Online | $2,100 |
-| [NOC Zero: Learn. Build. Fix.](https://www.hackathonradar.com/database/hackathon/noc-zero-learn-build-fix-2026) 🎓 | Nov 29, 2026 – Jan 5, 2027 | Chennai, India | 📍 In-person | — |
 | [Ghanex End-Of-Year Buildathon 2026](https://www.hackathonradar.com/database/hackathon/ghanex-end-of-year-buildathon-2026) | Nov 29, 2026 – Dec 28, 2026 | Anywhere | 🌐 Online | — |
 | [DATAXSCAPE 2.0](https://www.hackathonradar.com/database/hackathon/dataxscape-2-0-2026) 🎓 | Nov 29, 2026 – Dec 20, 2026 | Thiruvallur, India | 📍 In-person | — |
 | [STEM For Tomorrow](https://www.hackathonradar.com/database/hackathon/stem-for-tomorrow-2026) 🎓 | Nov 30, 2026 – Dec 19, 2026 | Anywhere | 🌐 Online | $100 |
+| [Aurelion 2.0 International AI Innovation Camp and Hackathon](https://www.hackathonradar.com/database/hackathon/aurelion-2-0-international-ai-innovation-camp-and-hackathon-2026) | Nov 30, 2026 – Feb 9, 2027 | Coimbatore, India | 📍 In-person | — |
 | [VishwaNova 2.0](https://www.hackathonradar.com/database/hackathon/vishwanova-2-0-2026) 🎓 | Nov 30, 2026 – Jan 30, 2027 | Pune, India | 🔀 Hybrid | $3,600 |
+| [Build Setu 2026: National Prototype & Ai Hackathon](https://www.hackathonradar.com/database/hackathon/build-setu-2026-national-prototype-and-ai-hackathon) 🎓 | Nov 30, 2026 – Jan 10, 2027 | Anywhere | 🌐 Online | $2,398 |
 | [Clone Hackathon](https://www.hackathonradar.com/database/hackathon/clone-hackathon-2026) | Nov 30, 2026 – Jan 6, 2027 | Anywhere | 🌐 Online | $2,160 |
 | [SKYVEX'26](https://www.hackathonradar.com/database/hackathon/skyvex-26-2026) | Nov 30, 2026 – Jan 10, 2027 | Bhopal, India | 🔀 Hybrid | $1,200 |
-| [Aurelion 2.0 International AI Innovation Camp and Hackathon](https://www.hackathonradar.com/database/hackathon/aurelion-2-0-international-ai-innovation-camp-and-hackathon-2026) | Nov 30, 2026 – Feb 9, 2027 | Coimbatore, India | 📍 In-person | — |
-| [404 Not Found:Hackathon edition](https://www.hackathonradar.com/database/hackathon/404-not-found-hackathon-edition-2026) | Nov 30, 2026 – Jan 10, 2027 | Delhi, India | 📍 In-person | $600 |
-| [Build Setu 2026: National Prototype & Ai Hackathon](https://www.hackathonradar.com/database/hackathon/build-setu-2026-national-prototype-and-ai-hackathon) 🎓 | Nov 30, 2026 – Jan 10, 2027 | Anywhere | 🌐 Online | $2,398 |
 | [BeachHack Season 8](https://www.hackathonradar.com/database/hackathon/beachhack-season-8-2026) 🎓 | Nov 30, 2026 – Feb 7, 2027 | Thrissur, India | 📍 In-person | $10,800 |
 | [CODEX  Buildathon 2026](https://www.hackathonradar.com/database/hackathon/codex-buildathon-2026) | Nov 30, 2026 – Nov 30, 2027 | Anywhere | 🌐 Online | $60 |
-| [DDH26 Nordic - Drone Defense Hackathon Nordics](https://www.hackathonradar.com/database/hackathon/ddh26-nordic-drone-defense-hackathon-nordics-2026) | Dec 1, 2026 – Dec 20, 2026 | Stockholm, Sweden | 🔀 Hybrid | — |
+| [404 Not Found:Hackathon edition](https://www.hackathonradar.com/database/hackathon/404-not-found-hackathon-edition-2026) | Nov 30, 2026 – Jan 10, 2027 | Delhi, India | 📍 In-person | $600 |
 | [Code Olympics Winter Championship 2026 — Four Disciplines, One Overall Champion](https://www.hackathonradar.com/database/hackathon/code-olympics-winter-championship-2026-four-disciplines-one) | Dec 1, 2026 – Dec 31, 2026 | Anywhere | 🌐 Online | — |
+| [DDH26 Nordic - Drone Defense Hackathon Nordics](https://www.hackathonradar.com/database/hackathon/ddh26-nordic-drone-defense-hackathon-nordics-2026) | Dec 1, 2026 – Dec 20, 2026 | Stockholm, Sweden | 🔀 Hybrid | — |
 | [Predicting Employee Attrition](https://www.hackathonradar.com/database/hackathon/predicting-employee-attrition-2026) | Dec 1, 2026 – Dec 31, 2026 | Anywhere | 🌐 Online | — |
-| [Zyrelyx Global AI Hackathon](https://www.hackathonradar.com/database/hackathon/zyrelyx-global-ai-hackathon-2026) | Dec 1, 2026 – Dec 31, 2026 | Anywhere | 🌐 Online | $15,000 |
 | [UrbanForge: Engineering Tomorrow's Cities](https://www.hackathonradar.com/database/hackathon/urbanforge-engineering-tomorrow-s-cities-2026) | Dec 1, 2026 – Dec 28, 2026 | Anywhere | 🌐 Online | — |
+| [Zyrelyx Global AI Hackathon](https://www.hackathonradar.com/database/hackathon/zyrelyx-global-ai-hackathon-2026) | Dec 1, 2026 – Dec 31, 2026 | Anywhere | 🌐 Online | $15,000 |
 | [305 CodeFest Edition December 2026](https://www.hackathonradar.com/database/hackathon/305-codefest-edition-december-2026) 🎓 | Dec 1, 2026 – Jan 1, 2027 | Anywhere | 🌐 Online | $50 |
 | [The ALT Game Jam](https://www.hackathonradar.com/database/hackathon/the-alt-game-jam-2026) | Dec 1, 2026 – Dec 23, 2026 | Anywhere | 🌐 Online | — |
 | [Twilio Voice AI Hackathon](https://www.hackathonradar.com/database/hackathon/twilio-voice-ai-hackathon-2026) | Dec 1, 2026 – Jan 26, 2027 | Anywhere | 🌐 Online | $30,000 |
 | [HackTheFuture Hackathon](https://www.hackathonradar.com/database/hackathon/hackthefuture-hackathon-2026) | Dec 1, 2026 – Jan 4, 2027 | Anywhere | 🌐 Online | — |
-| [Operation Blackout: Doomsday Protocol CTF](https://www.hackathonradar.com/database/hackathon/operation-blackout-doomsday-protocol-ctf-2026) | Dec 1, 2026 – Jan 2, 2027 | Anywhere | 🌐 Online | — |
 | [OfEd Agent Engineering Hackathon 2026: Data, Evals & Optimisation – Build and Measure AI Agents](https://www.hackathonradar.com/database/hackathon/ofed-agent-engineering-hackathon-2026-data-evals-and-optimis) 🎓 | Dec 1, 2026 – Dec 23, 2026 | Anywhere | 🌐 Online | $300 |
+| [Operation Blackout: Doomsday Protocol CTF](https://www.hackathonradar.com/database/hackathon/operation-blackout-doomsday-protocol-ctf-2026) | Dec 1, 2026 – Jan 2, 2027 | Anywhere | 🌐 Online | — |
 | [Winter Data Science Hackathon](https://www.hackathonradar.com/database/hackathon/winter-data-science-hackathon-2026) | Dec 2, 2026 – Jan 3, 2027 | Anywhere | 🌐 Online | $1,800 |
-| [CINECA Open Hackathon](https://www.hackathonradar.com/database/hackathon/cineca-open-hackathon-2026) | Dec 2, 2026 – Dec 17, 2026 | Anywhere | 🌐 Online | — |
 | [HackGround INDIA 2.0](https://www.hackathonradar.com/database/hackathon/hackground-india-2-0-2026) 🎓 | Dec 2, 2026 – Feb 13, 2027 | Delhi, India | 📍 In-person | $600 |
-| [BOTFOLIO: The Game Theory X Finance Competition](https://www.hackathonradar.com/database/hackathon/botfolio-the-game-theory-x-finance-competition-2026) 🎓 | Dec 2, 2026 – Feb 14, 2027 | Cochin, India | 🔀 Hybrid | — |
-| [Winter of Code Social 2026](https://www.hackathonradar.com/database/hackathon/winter-of-code-social-2026) | Dec 2, 2026 – Jan 31, 2027 | Anywhere | 🌐 Online | — |
-| [TechFiesta'27](https://www.hackathonradar.com/database/hackathon/techfiesta-27-2026) 🎓 | Dec 2, 2026 – Feb 20, 2027 | Anywhere | 🌐 Online | $4,200 |
 | [The Frontier](https://www.hackathonradar.com/database/hackathon/the-frontier-2026) | Dec 2, 2026 – Dec 19, 2026 | Anywhere | 🌐 Online | — |
 | [EchoVerse 2026](https://www.hackathonradar.com/database/hackathon/echoverse-2026) | Dec 2, 2026 – Dec 26, 2026 | Delhi, India | 🔀 Hybrid | — |
+| [Winter of Code Social 2026](https://www.hackathonradar.com/database/hackathon/winter-of-code-social-2026) | Dec 2, 2026 – Jan 31, 2027 | Anywhere | 🌐 Online | — |
+| [TechFiesta'27](https://www.hackathonradar.com/database/hackathon/techfiesta-27-2026) 🎓 | Dec 2, 2026 – Feb 20, 2027 | Anywhere | 🌐 Online | $4,200 |
 | [Gemini AI Hackathon 2026](https://www.hackathonradar.com/database/hackathon/gemini-ai-hackathon-2026) 🎓 | Dec 2, 2026 – Jan 31, 2027 | Anywhere | 🌐 Online | $192 |
+| [BOTFOLIO: The Game Theory X Finance Competition](https://www.hackathonradar.com/database/hackathon/botfolio-the-game-theory-x-finance-competition-2026) 🎓 | Dec 2, 2026 – Feb 14, 2027 | Cochin, India | 🔀 Hybrid | — |
 | [DS2 Hackathon: Make the Pilot Data Make Sense](https://www.hackathonradar.com/database/hackathon/ds2-hackathon-make-the-pilot-data-make-sense-2026) | Dec 3, 2026 – Jan 3, 2027 | Anywhere | 🌐 Online | $2,592 |
 | [Scetathon 2.0](https://www.hackathonradar.com/database/hackathon/scetathon-2-0-2026) 🎓 | Dec 3, 2026 – Dec 25, 2026 | Surat, India | 🔀 Hybrid | $360 |
 | [GRAB THE TECH X The Code Vibes Hackathon 2026–27](https://www.hackathonradar.com/database/hackathon/grab-the-tech-x-the-code-vibes-hackathon-2026-27) | Dec 3, 2026 – Jan 13, 2027 | Dehradun, India | 📍 In-person | $1,200 |
 | [Dunesday](https://www.hackathonradar.com/database/hackathon/dunesday-2026) 🎓 | Dec 3, 2026 – Jan 11, 2027 | Delhi, India | 🔀 Hybrid | — |
+| [Collzap College Fest'26 (Hackathon)](https://www.hackathonradar.com/database/hackathon/collzap-college-fest-26-hackathon-2026) 🎓 | Dec 3, 2026 – Dec 19, 2026 | Anywhere | 🌐 Online | — |
 | [Beyond Limits 2027](https://www.hackathonradar.com/database/hackathon/beyond-limits-2027-2026) | Dec 3, 2026 – Apr 24, 2027 | Anywhere | 🌐 Online | $5,400 |
 | [DATAFORGE \|\| E-Summit'27](https://www.hackathonradar.com/database/hackathon/dataforge-e-summit-27-2026) 🎓 | Dec 3, 2026 – Jan 31, 2027 | Roorkee, India | 🔀 Hybrid | $960 |
-| [Collzap College Fest'26 (Hackathon)](https://www.hackathonradar.com/database/hackathon/collzap-college-fest-26-hackathon-2026) 🎓 | Dec 3, 2026 – Dec 19, 2026 | Anywhere | 🌐 Online | — |
-| [Engineering Microbial Consortia Challenge](https://www.hackathonradar.com/database/hackathon/engineering-microbial-consortia-challenge-2026) | Dec 4, 2026 – Feb 4, 2030 | Leipzig, Germany | 🔀 Hybrid | $4,644,000 |
 | [AI Business Value Hackathon](https://www.hackathonradar.com/database/hackathon/ai-business-value-hackathon-2026-9cc6) | Dec 4, 2026 – Nov 29, 2027 | Anywhere | 🌐 Online | — |
+| [Engineering Microbial Consortia Challenge](https://www.hackathonradar.com/database/hackathon/engineering-microbial-consortia-challenge-2026) | Dec 4, 2026 – Feb 4, 2030 | Leipzig, Germany | 🔀 Hybrid | $4,644,000 |
 | [FRONTIER//26](https://www.hackathonradar.com/database/hackathon/frontier-26-2026) | Dec 4, 2026 – Dec 25, 2026 | Anywhere | 🌐 Online | — |
 | [AGENTRA 2K26](https://www.hackathonradar.com/database/hackathon/agentra-2k26-2026) | Dec 4, 2026 – Feb 12, 2027 | Anywhere | 🌐 Online | — |
 | [CodeOfDuty Hackathon](https://www.hackathonradar.com/database/hackathon/codeofduty-hackathon-2026) | Dec 4, 2026 – Jan 6, 2027 | Anywhere | 🌐 Online | — |
 | [CSIR-INSTI FarmEdge TinyML Challenge](https://www.hackathonradar.com/database/hackathon/csir-insti-farmedge-tinyml-challenge-2026) | Dec 4, 2026 – Mar 1, 2027 | Anywhere | 🌐 Online | $1,000 |
 | [Bitathon 2027](https://www.hackathonradar.com/database/hackathon/bitathon-2027-2026) 🎓 | Dec 4, 2026 – Feb 13, 2027 | Sanquelim, India | 📍 In-person | — |
-| [WEBATHON 3.0](https://www.hackathonradar.com/database/hackathon/webathon-3-0-2026) 🎓 | Dec 4, 2026 – Jan 21, 2027 | Mumbai, India | 🔀 Hybrid | $600 |
+| [Build & Hired Sprint](https://www.hackathonradar.com/database/hackathon/build-and-hired-sprint-2026) | Dec 4, 2026 – Dec 18, 2026 | Bengaluru, India | 📍 In-person | — |
+| [Hackwise: The Hackathon Event \| IRIS'27](https://www.hackathonradar.com/database/hackathon/hackwise-the-hackathon-event-iris-27-2026) 🎓 | Dec 4, 2026 – Dec 19, 2026 | Indore, India | 🔀 Hybrid | $720 |
 | [RAGNATHON – Hackathon](https://www.hackathonradar.com/database/hackathon/ragnathon-hackathon-2026) | Dec 4, 2026 – Jan 2, 2027 | Ujjain, India | 🔀 Hybrid | $1,620 |
 | [Realms 2.0 – National XR Hackathon](https://www.hackathonradar.com/database/hackathon/realms-2-0-national-xr-hackathon-2026) | Dec 4, 2026 – Jan 18, 2027 | Mumbai, India | 🔀 Hybrid | $1,800 |
-| [Hackwise: The Hackathon Event \| IRIS'27](https://www.hackathonradar.com/database/hackathon/hackwise-the-hackathon-event-iris-27-2026) 🎓 | Dec 4, 2026 – Dec 19, 2026 | Indore, India | 🔀 Hybrid | $720 |
+| [WEBATHON 3.0](https://www.hackathonradar.com/database/hackathon/webathon-3-0-2026) 🎓 | Dec 4, 2026 – Jan 21, 2027 | Mumbai, India | 🔀 Hybrid | $600 |
 | [Codesummit 3.0 – National Level Coding Competition](https://www.hackathonradar.com/database/hackathon/codesummit-3-0-national-level-coding-competition-2026) 🎓 | Dec 4, 2026 – Jan 2, 2027 | Navi Mumbai, India | 🔀 Hybrid | $600 |
-| [Build & Hired Sprint](https://www.hackathonradar.com/database/hackathon/build-and-hired-sprint-2026) | Dec 4, 2026 – Dec 18, 2026 | Bengaluru, India | 📍 In-person | — |
 | [RL Gym Hackathon](https://www.hackathonradar.com/database/hackathon/rl-gym-hackathon-2026) | Dec 5, 2026 – Dec 18, 2026 | Anywhere | 🌐 Online | — |
 | [BioDiscovery: Exploring the Science of Life](https://www.hackathonradar.com/database/hackathon/biodiscovery-exploring-the-science-of-life-2026) 🎓 | Dec 5, 2026 – Dec 26, 2026 | Anywhere | 🌐 Online | — |
 | [AI for Humanity](https://www.hackathonradar.com/database/hackathon/ai-for-humanity-2026) | Dec 5, 2026 – Dec 27, 2026 | Anywhere | 🌐 Online | — |
@@ -333,30 +328,30 @@ event's own page. Found an error? [Let us know](https://www.hackathonradar.com/c
 | [VERSEHACK 1.0 -Open Innovation Hackathon](https://www.hackathonradar.com/database/hackathon/versehack-1-0-open-innovation-hackathon-2026) 🎓 | Dec 5, 2026 – Jan 6, 2027 | Anywhere | 🌐 Online | — |
 | [PROJECT ZERO 2027 \| International 36-Hour Online Hackathon – From Zero to Startup](https://www.hackathonradar.com/database/hackathon/project-zero-2027-international-36-hour-online-hackathon-fro-2026) | Dec 5, 2026 – Feb 15, 2027 | Anywhere | 🌐 Online | — |
 | [Hackstead: Winterfest](https://www.hackathonradar.com/database/hackathon/hackstead-winterfest-2026) 🎓 | Dec 6, 2026 – Dec 20, 2026 | Anywhere | 🌐 Online | $2,930 |
-| [Ingenium PRAGYAN'27 - Hardware Hackathon](https://www.hackathonradar.com/database/hackathon/ingenium-pragyan-27-hardware-hackathon-2026) 🎓 | Dec 6, 2026 – Feb 21, 2027 | Anywhere | 🌐 Online | $1,800 |
-| [CGCU AgentForge 2027 – Building the Future of Enterprise AI & Autonomous Systems](https://www.hackathonradar.com/database/hackathon/cgcu-agentforge-2027-building-the-future-of-enterprise-ai-an-2026) 🎓 | Dec 6, 2026 – Jan 14, 2027 | Mohali, India | 📍 In-person | $1,896 |
 | [Gronex Engineering Cup #2: Production Incident Debugging Contest](https://www.hackathonradar.com/database/hackathon/gronex-engineering-cup-2-production-incident-debugging-conte-2026) | Dec 6, 2026 – Dec 18, 2026 | Anywhere | 🌐 Online | — |
+| [CGCU AgentForge 2027 – Building the Future of Enterprise AI & Autonomous Systems](https://www.hackathonradar.com/database/hackathon/cgcu-agentforge-2027-building-the-future-of-enterprise-ai-an-2026) 🎓 | Dec 6, 2026 – Jan 14, 2027 | Mohali, India | 📍 In-person | $1,896 |
+| [Ingenium PRAGYAN'27 - Hardware Hackathon](https://www.hackathonradar.com/database/hackathon/ingenium-pragyan-27-hardware-hackathon-2026) 🎓 | Dec 6, 2026 – Feb 21, 2027 | Anywhere | 🌐 Online | $1,800 |
 | [MeetAndHack Hackathon](https://www.hackathonradar.com/database/hackathon/meetandhack-hackathon-2026) | Dec 6, 2026 – Jan 8, 2027 | Anywhere | 🌐 Online | — |
 | [Hack4Service: AcessHack](https://www.hackathonradar.com/database/hackathon/hack4service-acesshack-2026) | Dec 7, 2026 – Dec 18, 2026 | Anywhere | 🌐 Online | $35 |
 | [Codeathon '27](https://www.hackathonradar.com/database/hackathon/codeathon-27-2026) 🎓 | Dec 7, 2026 – Jan 6, 2027 | Anywhere | 🌐 Online | $420 |
 | [5-Day AI Evaluation Intensive Course with Google](https://www.hackathonradar.com/database/hackathon/5-day-ai-evaluation-intensive-course-with-google-2026) | Dec 7, 2026 – Jan 29, 2027 | Anywhere | 🌐 Online | — |
-| [HackCrypt 2.0: Beyond the Red Line](https://www.hackathonradar.com/database/hackathon/hackcrypt-2-0-beyond-the-red-line-2026) 🎓 | Dec 7, 2026 – Dec 21, 2026 | Mumbai, India | 📍 In-person | $1,200 |
-| [Code Kombat](https://www.hackathonradar.com/database/hackathon/code-kombat-2026) | Dec 7, 2026 – Feb 7, 2027 | Anywhere | 🌐 Online | $360 |
 | [Skillinf App Design Challenge 2026 – Design the Future of Skillinf](https://www.hackathonradar.com/database/hackathon/skillinf-app-design-challenge-2026-design-the-future-of-skil) | Dec 7, 2026 – Dec 19, 2026 | Anywhere | 🌐 Online | $216 |
 | [TECHNIKA ’27](https://www.hackathonradar.com/database/hackathon/technika-27-2026) 🎓 | Dec 7, 2026 – Jan 15, 2027 | Patna, India | 🔀 Hybrid | $360 |
+| [BUG2GOLD](https://www.hackathonradar.com/database/hackathon/bug2gold-2026-ca00) 🎓 | Dec 7, 2026 – Dec 21, 2026 | Anywhere | 🌐 Online | — |
 | [Hackathon/Codechallenges](https://www.hackathonradar.com/database/hackathon/hackathon-codechallenges-2026) | Dec 7, 2026 – Dec 23, 2026 | Anywhere | 🌐 Online | — |
+| [Agentic Architect Accelerator, India](https://www.hackathonradar.com/database/hackathon/agentic-architect-accelerator-india-2026) | Dec 7, 2026 – Jan 31, 2027 | Anywhere | 🌐 Online | — |
 | [30-Day AI Agent Challenge – Build a Working AI Agent, Get It Verified \| OfEd Professionals](https://www.hackathonradar.com/database/hackathon/30-day-ai-agent-challenge-build-a-working-ai-agent-get-it-ve-2026) | Dec 7, 2026 – Jan 6, 2027 | Anywhere | 🌐 Online | — |
 | [Bypass CTF](https://www.hackathonradar.com/database/hackathon/bypass-ctf-2026) 🎓 | Dec 7, 2026 – Dec 25, 2026 | Pune, India | 🔀 Hybrid | $3,000 |
-| [BUG2GOLD](https://www.hackathonradar.com/database/hackathon/bug2gold-2026-ca00) 🎓 | Dec 7, 2026 – Dec 21, 2026 | Anywhere | 🌐 Online | — |
+| [Code Kombat](https://www.hackathonradar.com/database/hackathon/code-kombat-2026) | Dec 7, 2026 – Feb 7, 2027 | Anywhere | 🌐 Online | $360 |
 | [Java training Re-Exam](https://www.hackathonradar.com/database/hackathon/java-training-re-exam-2026) | Dec 7, 2026 – Dec 26, 2026 | Anywhere | 🌐 Online | — |
-| [Agentic Architect Accelerator, India](https://www.hackathonradar.com/database/hackathon/agentic-architect-accelerator-india-2026) | Dec 7, 2026 – Jan 31, 2027 | Anywhere | 🌐 Online | — |
+| [HackCrypt 2.0: Beyond the Red Line](https://www.hackathonradar.com/database/hackathon/hackcrypt-2-0-beyond-the-red-line-2026) 🎓 | Dec 7, 2026 – Dec 21, 2026 | Mumbai, India | 📍 In-person | $1,200 |
 | [ChaiAndCode Hackathon](https://www.hackathonradar.com/database/hackathon/chaiandcode-hackathon-2026) | Dec 7, 2026 – Jan 19, 2027 | Anywhere | 🌐 Online | — |
 | [CSAI RESEARCH \| WINTER 26](https://www.hackathonradar.com/database/hackathon/csai-research-winter-26-2026) 🎓 | Dec 8, 2026 – Jan 1, 2027 | Anywhere | 🌐 Online | $1,000 |
-| [CODEATHON '27 – Innovate. Build. Transform.](https://www.hackathonradar.com/database/hackathon/codeathon-27-innovate-build-transform-2026) 🎓 | Dec 8, 2026 – Jan 3, 2027 | Coimbatore, India | 🔀 Hybrid | $420 |
 | [JustCodeIt Hackathon](https://www.hackathonradar.com/database/hackathon/justcodeit-hackathon-2026) | Dec 8, 2026 – Dec 31, 2026 | Anywhere | 🌐 Online | — |
-| [Klymb AI Hackathon 2026: One Hackathon, Two Ways to Build](https://www.hackathonradar.com/database/hackathon/klymb-ai-hackathon-2026-one-hackathon-two-ways-to-build) | Dec 8, 2026 – Dec 18, 2026 | Anywhere | 🌐 Online | — |
 | [IDC-THINK-WAVE 2026](https://www.hackathonradar.com/database/hackathon/idc-think-wave-2026) | Dec 8, 2026 – Dec 19, 2026 | Pune, India | 📍 In-person | — |
 | [MLCodefest Hackathon](https://www.hackathonradar.com/database/hackathon/mlcodefest-hackathon-2026) | Dec 8, 2026 – Feb 26, 2027 | Jodhpur, India | 📍 In-person | — |
+| [Klymb AI Hackathon 2026: One Hackathon, Two Ways to Build](https://www.hackathonradar.com/database/hackathon/klymb-ai-hackathon-2026-one-hackathon-two-ways-to-build) | Dec 8, 2026 – Dec 18, 2026 | Anywhere | 🌐 Online | — |
+| [CODEATHON '27 – Innovate. Build. Transform.](https://www.hackathonradar.com/database/hackathon/codeathon-27-innovate-build-transform-2026) 🎓 | Dec 8, 2026 – Jan 3, 2027 | Coimbatore, India | 🔀 Hybrid | $420 |
 | [Code Wars](https://www.hackathonradar.com/database/hackathon/code-wars-2026) 🎓 | Dec 8, 2026 – Feb 27, 2027 | Jodhpur, India | 📍 In-person | — |
 | [ConstructEd 2026](https://www.hackathonradar.com/database/hackathon/constructed-2026) | Dec 9, 2026 – Dec 29, 2026 | Anywhere | 🌐 Online | $500 |
 | [Road Safety Hackathon 2027](https://www.hackathonradar.com/database/hackathon/road-safety-hackathon-2027-2026) | Dec 9, 2026 – Dec 20, 2026 | Anywhere | 🌐 Online | — |
@@ -364,13 +359,11 @@ event's own page. Found an error? [Let us know](https://www.hackathonradar.com/c
 | [AARAMBH -The HR Hackathon](https://www.hackathonradar.com/database/hackathon/aarambh-the-hr-hackathon-2026) | Dec 9, 2026 – Jan 30, 2027 | Anywhere | 🌐 Online | — |
 | [Ideathon](https://www.hackathonradar.com/database/hackathon/ideathon-2026-8466) | Dec 9, 2026 – Feb 27, 2027 | Jodhpur, India | 📍 In-person | — |
 | [AI AGENT HACKATHON 2026](https://www.hackathonradar.com/database/hackathon/ai-agent-hackathon-2026-f5cf) | Dec 10, 2026 – Dec 27, 2026 | Anywhere | 🌐 Online | $600 |
-| [Arioron Think 2026](https://www.hackathonradar.com/database/hackathon/arioron-think-2026) | Dec 10, 2026 – Dec 17, 2026 | Anywhere | 🌐 Online | — |
-| [AI in Finance: Investing & Financial Decisions](https://www.hackathonradar.com/database/hackathon/ai-in-finance-investing-and-financial-decisions-2026) 🎓 | Dec 10, 2026 – Jan 11, 2027 | Anywhere | 🌐 Online | — |
 | [Computational Science Challenge](https://www.hackathonradar.com/database/hackathon/computational-science-challenge-2026) 🎓 | Dec 10, 2026 – Dec 26, 2026 | Anywhere | 🌐 Online | — |
+| [AI in Finance: Investing & Financial Decisions](https://www.hackathonradar.com/database/hackathon/ai-in-finance-investing-and-financial-decisions-2026) 🎓 | Dec 10, 2026 – Jan 11, 2027 | Anywhere | 🌐 Online | — |
 | [Future Materials](https://www.hackathonradar.com/database/hackathon/future-materials-2026) 🎓 | Dec 10, 2026 – Dec 26, 2026 | Anywhere | 🌐 Online | — |
 | [CTF Cicada 2026](https://www.hackathonradar.com/database/hackathon/ctf-cicada-2026) | Dec 10, 2026 – Jan 10, 2027 | Anywhere | 🌐 Online | — |
 | [Smart Infrastructure](https://www.hackathonradar.com/database/hackathon/smart-infrastructure-2026) 🎓 | Dec 10, 2026 – Dec 26, 2026 | Anywhere | 🌐 Online | — |
-| [Ryze Hacks 2026](https://www.hackathonradar.com/database/hackathon/ryze-hacks-2026) 🎓 | Dec 10, 2026 – Dec 18, 2026 | Anywhere | 🌐 Online | $3,260 |
 | [Stellar Hacks: Full Orbit](https://www.hackathonradar.com/database/hackathon/stellar-hacks-full-orbit-2026) | Dec 10, 2026 – Dec 29, 2026 | Anywhere | 🌐 Online | $10,000 |
 | [Thunder Code Season 01](https://www.hackathonradar.com/database/hackathon/thunder-code-season-01-2026) 🎓 | Dec 10, 2026 – Dec 18, 2026 | Anywhere | 🌐 Online | — |
 | [Merry Shipmas · Online](https://www.hackathonradar.com/database/hackathon/merry-shipmas-online-2026) | Dec 12, 2026 – Dec 20, 2026 | Anywhere | 🌐 Online | — |
@@ -380,35 +373,21 @@ event's own page. Found an error? [Let us know](https://www.hackathonradar.com/c
 | [>Backend Reloaded](https://www.hackathonradar.com/database/hackathon/backend-reloaded-2026) | Dec 15, 2026 – Dec 21, 2026 | Anywhere | 🌐 Online | $3,000 |
 | [Women in Data 2026](https://www.hackathonradar.com/database/hackathon/women-in-data-2026) | Dec 15, 2026 – Dec 18, 2026 | Anywhere | 🌐 Online | $540 |
 | [Hackfinity27](https://www.hackathonradar.com/database/hackathon/hackfinity27-2026) | Dec 15, 2026 – Dec 18, 2026 | Anywhere | 🌐 Online | — |
-| [NextGen Hackathon](https://www.hackathonradar.com/database/hackathon/nextgen-hackathon-2026-d9ce) | Dec 16, 2026 – Dec 18, 2026 | Nice, France | 📍 In-person | $10,000 |
-| [Pixel to Planet:  STEM Hackathon pour les filles à Paris](https://www.hackathonradar.com/database/hackathon/pixel-to-planet-stem-hackathon-pour-les-filles-a-paris-2026) | Dec 16, 2026 – Dec 17, 2026 | Paris, France | 📍 In-person | — |
 | [Hackathon São Paulo - Hub de Inovação Climática](https://www.hackathonradar.com/database/hackathon/hackathon-sao-paulo-hub-de-inovacao-climatica-2026) | Dec 16, 2026 – Dec 18, 2026 | São Paulo, Brazil | 📍 In-person | — |
-| [Capture The Flag](https://www.hackathonradar.com/database/hackathon/capture-the-flag-2026-53a7d8ec) | Dec 17, 2026 | Anywhere | 🌐 Online | — |
-| [EXECEPTIONS-2026](https://www.hackathonradar.com/database/hackathon/execeptions-2026) | Dec 17, 2026 – Dec 18, 2026 | RV college of engineering | 📍 In-person | $40,000 |
-| [Capture The Flag 2026](https://www.hackathonradar.com/database/hackathon/capture-the-flag-2026) 🎓 | Dec 17, 2026 | Mumbai, India | 📍 In-person | $360 |
-| [HackNorth: Polar Edition](https://www.hackathonradar.com/database/hackathon/hacknorth-polar-edition-2026) 🎓 | Dec 17, 2026 – Dec 18, 2026 | Chennai, India | 📍 In-person | — |
-| [HACK FIESTA](https://www.hackathonradar.com/database/hackathon/hack-fiesta-2026) | Dec 17, 2026 | Anywhere | 🌐 Online | — |
-| [Global Youth Hackathon](https://www.hackathonradar.com/database/hackathon/global-youth-hackathon-2026) | Dec 17, 2026 | Anywhere | 🌐 Online | — |
 | [U-Tec Hackathon Gamma](https://www.hackathonradar.com/database/hackathon/u-tec-hackathon-gamma-2026) | Dec 17, 2026 – Dec 18, 2026 | Bharatpur, Nepal | 📍 In-person | $1,200 |
-| [Buildathon Berlin by MongoDB & HYPE](https://www.hackathonradar.com/database/hackathon/buildathon-berlin-by-mongodb-and-hype-2026) | Dec 17, 2026 | Berlin, Germany | 📍 In-person | — |
-| [Ground Zero: The £0 GTM Hackathon](https://www.hackathonradar.com/database/hackathon/ground-zero-the-0-gtm-hackathon-2026) | Dec 17, 2026 | London, United Kingdom | 📍 In-person | — |
-| [Lexroom Sales Hackathon](https://www.hackathonradar.com/database/hackathon/lexroom-sales-hackathon-2026) | Dec 17, 2026 | Milan, Italy | 📍 In-person | — |
-| [kickoff(): hack, demo, play FC27 at Fulham’s Craven Cottage](https://www.hackathonradar.com/database/hackathon/kickoff-hack-demo-play-fc27-at-fulham-s-craven-cottage-2026) | Dec 17, 2026 | London, United Kingdom | 📍 In-person | — |
-| [Data and AI Hackathon 2.0](https://www.hackathonradar.com/database/hackathon/data-and-ai-hackathon-2-0-2026) | Dec 17, 2026 – Dec 18, 2026 | San Francisco, United States | 📍 In-person | — |
+| [Southwestern Europe Regional Programming Contest (SWERC) 2026](https://www.hackathonradar.com/database/hackathon/southwestern-europe-regional-programming-contest-swerc-2026) 🎓 | Dec 18, 2026 – Dec 20, 2026 | Barcelona, Lyon, Cesena, ES, FR, IT | 🔀 Hybrid | — |
 | [Hack With Hyderabad 4.0](https://www.hackathonradar.com/database/hackathon/hack-with-hyderabad-4-0-2026) | Dec 18, 2026 | Microsoft Office Hyderabad | 📍 In-person | — |
 | [BTÜ Evredot Game Jam](https://www.hackathonradar.com/database/hackathon/btu-evredot-game-jam-2026) | Dec 18, 2026 – Dec 20, 2026 | Anywhere | 🌐 Online | — |
 | [Sandeep Kumar Lankapure Hack With Hyderabad 4.0](https://www.hackathonradar.com/database/hackathon/sandeep-kumar-lankapure-hack-with-hyderabad-4-0-2026) | Dec 18, 2026 | Hyderabad, India | 📍 In-person | — |
-| [Hackathon 2026](https://www.hackathonradar.com/database/hackathon/hackathon-2026-b00c) 🎓 | Dec 18, 2026 | Nicosia, Cyprus | 📍 In-person | — |
-| [Southwestern Europe Regional Programming Contest (SWERC) 2026](https://www.hackathonradar.com/database/hackathon/southwestern-europe-regional-programming-contest-swerc-2026) 🎓 | Dec 18, 2026 – Dec 20, 2026 | Barcelona, Lyon, Cesena, ES, FR, IT | 🔀 Hybrid | — |
 | [Cursor Hackathon Vienna](https://www.hackathonradar.com/database/hackathon/cursor-hackathon-vienna-2026) | Dec 18, 2026 | Wien, Austria | 📍 In-person | — |
 | [Vibe Coders Christmas Jam: feat. Base44](https://www.hackathonradar.com/database/hackathon/vibe-coders-christmas-jam-feat-base44-2026) | Dec 18, 2026 | Singapore, Singapore | 📍 In-person | — |
 | [Green Rising Methane Innovation Challenge](https://www.hackathonradar.com/database/hackathon/green-rising-methane-innovation-challenge-2026) | Dec 18, 2026 – Feb 14, 2027 | Anywhere | 🌐 Online | $10,000 |
 | [Quest Jam](https://www.hackathonradar.com/database/hackathon/quest-jam-2026) | Dec 18, 2026 – Dec 20, 2026 | Istanbul, Turkey | 📍 In-person | — |
 | [IceBreaking Jam 5](https://www.hackathonradar.com/database/hackathon/icebreaking-jam-5-2026) | Dec 18, 2026 – Dec 20, 2026 | Istanbul, Turkey | 📍 In-person | — |
 | [hack55](https://www.hackathonradar.com/database/hackathon/hack55-2026) 🎓 | Dec 18, 2026 – Dec 21, 2026 | Anywhere | 🌐 Online | — |
-| [OVO Hack 48](https://www.hackathonradar.com/database/hackathon/ovo-hack-48-2026) | Dec 19, 2026 – Dec 20, 2026 | Anywhere | 🌐 Online | — |
-| [AI Natives December Hackathon](https://www.hackathonradar.com/database/hackathon/ai-natives-december-hackathon-2026) | Dec 19, 2026 | Leipzig, Germany | 📍 In-person | — |
 | [Hack4Health](https://www.hackathonradar.com/database/hackathon/hack4health-2026) 🎓 | Dec 19, 2026 | London, United Kingdom | 📍 In-person | — |
+| [AI Natives December Hackathon](https://www.hackathonradar.com/database/hackathon/ai-natives-december-hackathon-2026) | Dec 19, 2026 | Leipzig, Germany | 📍 In-person | — |
+| [OVO Hack 48](https://www.hackathonradar.com/database/hackathon/ovo-hack-48-2026) | Dec 19, 2026 – Dec 20, 2026 | Anywhere | 🌐 Online | — |
 | [Conf Muslim '26 Hackathon](https://www.hackathonradar.com/database/hackathon/conf-muslim-26-hackathon-2026) | Dec 19, 2026 | Petaling Jaya, Malaysia | 📍 In-person | — |
 | [Social Hack Day #79](https://www.hackathonradar.com/database/hackathon/social-hack-day-79-2026) | Dec 19, 2026 | Nakano City, Japan | 📍 In-person | — |
 | [ContextCon Build: Bengaluru](https://www.hackathonradar.com/database/hackathon/contextcon-build-bengaluru-2026) | Dec 19, 2026 | Bengaluru, Karnataka, India | 📍 In-person | — |
@@ -425,12 +404,11 @@ event's own page. Found an error? [Let us know](https://www.hackathonradar.com/c
 | [Cosmo Hacks](https://www.hackathonradar.com/database/hackathon/cosmo-hacks-2026) 🎓 | Dec 19, 2026 – Jan 18, 2027 | Anywhere | 🌐 Online | $147,105 |
 | [Post-Quantum Hackathon](https://www.hackathonradar.com/database/hackathon/post-quantum-hackathon-2026) | Dec 19, 2026 – Dec 20, 2026 | Seattle, United States | 📍 In-person | — |
 | [End of the year Hackathon: University of Toronto](https://www.hackathonradar.com/database/hackathon/end-of-the-year-hackathon-university-of-toronto-2026) | Dec 19, 2026 – Dec 21, 2026 | Toronto, Canada | 📍 In-person | — |
-| [UNHACK 2026 \| NOVEMBER 7 & 8, 2026](https://www.hackathonradar.com/database/hackathon/unhack-2026-november-7-and-8-2026) | Dec 20, 2026 | Toronto, Canada | 📍 In-person | — |
 | [Physical AI Hackathon by Hebbian Robotics & OpenAI](https://www.hackathonradar.com/database/hackathon/physical-ai-hackathon-by-hebbian-robotics-and-openai-2026) | Dec 20, 2026 | Singapore, Singapore | 📍 In-person | $2,000 |
 | [Eskişehir Game Jam](https://www.hackathonradar.com/database/hackathon/eskisehir-game-jam-2026) | Dec 20, 2026 | Eskişehir, Turkey | 📍 In-person | — |
 | [CrackleHacks](https://www.hackathonradar.com/database/hackathon/cracklehacks-2026) 🎓 | Dec 20, 2026 – Dec 30, 2026 | Anywhere | 🌐 Online | $335 |
-| [Global FinTech Innovation Challenge 2026](https://www.hackathonradar.com/database/hackathon/global-fintech-innovation-challenge-2026) 🎓 | Dec 20, 2026 – Dec 27, 2026 | Anywhere | 🌐 Online | — |
 | [ForgeHacks December 2026](https://www.hackathonradar.com/database/hackathon/forgehacks-december-2026) 🎓 | Dec 20, 2026 – Dec 27, 2026 | Anywhere | 🌐 Online | $29,961 |
+| [Global FinTech Innovation Challenge 2026](https://www.hackathonradar.com/database/hackathon/global-fintech-innovation-challenge-2026) 🎓 | Dec 20, 2026 – Dec 27, 2026 | Anywhere | 🌐 Online | — |
 | [NEXT26 Hackathon](https://www.hackathonradar.com/database/hackathon/next26-hackathon-2026) 🎓 | Dec 21, 2026 – Dec 22, 2026 | Olkusz, Poland | 📍 In-person | — |
 | [Gemini 4 Hackathon with Google Deepmind ハッカソン東京](https://www.hackathonradar.com/database/hackathon/gemini-4-hackathon-with-google-deepmind-2026) | Dec 21, 2026 | Shinjuku City, Japan | 📍 In-person | — |
 | [Christmas Hackathon](https://www.hackathonradar.com/database/hackathon/christmas-hackathon-2026-dcb2) | Dec 22, 2026 | Brighton, United Kingdom | 🔀 Hybrid | — |
